@@ -340,7 +340,7 @@ body:not(:has(.hero)) .navbar:not(.scrolled) .mobile-menu-btn span {
     z-index: 0;
 }
 
-#hero-canvas {
+#hero-canvas, #hero-video {
     width: 100%;
     height: 100%;
     object-fit: cover;
